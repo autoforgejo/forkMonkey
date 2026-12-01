@@ -6442,6 +6442,23 @@
       },
       "story": "Your monkey evolved! Changes: pattern: swirls \u2192 hearts",
       "svg_filename": "2026-11-30_07-18_monkey.svg"
+    },
+    {
+      "timestamp": "2026-12-01T15:12:49.518896",
+      "dna_hash": "ae3d9b9f0f902495",
+      "generation": 2,
+      "mutation_count": 221,
+      "rarity_score": 28.333333333333332,
+      "traits": {
+        "body_color": "purple",
+        "face_expression": "sleepy",
+        "accessory": "monocle",
+        "pattern": "diamonds",
+        "background": "space",
+        "special": "glow"
+      },
+      "story": "Your monkey evolved! Changes: pattern: hearts \u2192 diamonds, special: sparkles \u2192 glow",
+      "svg_filename": "2026-12-01_15-12_monkey.svg"
     }
   ]
 }
