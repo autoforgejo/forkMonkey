@@ -52,11 +52,11 @@
 <rect width="400" height="400" fill="#1A0A00"/>
 <rect x="0" y="340" width="400" height="60" fill="#FF4500" opacity="0.6"/>
 <circle cx="30" cy="375" r="6" fill="#FF6600"/>
-<circle cx="181" cy="375" r="7" fill="#FF6600"/>
-<circle cx="332" cy="375" r="8" fill="#FF6600"/>
-<circle cx="143" cy="375" r="9" fill="#FF6600"/>
-<circle cx="294" cy="375" r="6" fill="#FF6600"/>
-<circle cx="105" cy="375" r="7" fill="#FF6600"/>
+<circle cx="33" cy="375" r="7" fill="#FF6600"/>
+<circle cx="36" cy="375" r="8" fill="#FF6600"/>
+<circle cx="39" cy="375" r="9" fill="#FF6600"/>
+<circle cx="42" cy="375" r="6" fill="#FF6600"/>
+<circle cx="45" cy="375" r="7" fill="#FF6600"/>
 <circle cx="200" cy="200" r="160" fill="none" stroke="#9400D3" stroke-width="4" opacity="0.3"/><circle cx="200" cy="200" r="175" fill="none" stroke="#4B0082" stroke-width="2" opacity="0.2"/>
 <ellipse cx="115" cy="140" rx="45" ry="50" fill="#9370DB" filter="url(#shadow)"/>
 <ellipse cx="115" cy="140" rx="30" ry="35" fill="#FFB6C1"/>
@@ -66,15 +66,19 @@
 <ellipse cx="285" cy="145" rx="18" ry="22" fill="#FF9999"/>
 <ellipse cx="200" cy="200" rx="110" ry="115" fill="#9370DB" filter="url(#shadow)"/>
 <ellipse cx="180" cy="140" rx="50" ry="30" fill="#B19CD9" opacity="0.3"/>
-<g clip-path="url(#head-clip)"><text x="120" y="120" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="193" y="277" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="266" y="274" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="179" y="271" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="252" y="268" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="165" y="265" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="238" y="262" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="151" y="259" font-size="18" fill="#FFD700" opacity="0.5">★</text></g>
+<g clip-path="url(#head-clip)"><text x="120" y="120" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="189" y="161" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="258" y="202" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="167" y="243" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="236" y="124" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="145" y="165" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="214" y="206" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="123" y="247" font-size="18" fill="#FFD700" opacity="0.5">★</text></g>
 <ellipse cx="200" cy="235" rx="70" ry="60" fill="#FFDAB9"/>
 <ellipse cx="200" cy="250" rx="55" ry="40" fill="#DEB887" opacity="0.3"/>
 <ellipse cx="162" cy="185" rx="22" ry="24" fill="#000" opacity="0.08"/>
 <ellipse cx="238" cy="185" rx="22" ry="24" fill="#000" opacity="0.08"/>
-<ellipse cx="162" cy="185" rx="18" ry="8" fill="white"/>
-<ellipse cx="162" cy="187" rx="10" ry="5" fill="#3D2314"/>
-<ellipse cx="238" cy="185" rx="18" ry="8" fill="white"/>
-<ellipse cx="238" cy="187" rx="10" ry="5" fill="#3D2314"/>
+<ellipse cx="162" cy="185" rx="18" ry="20" fill="white"/>
+<circle cx="162" cy="185" r="12" fill="#3D2314"/>
+<circle cx="162" cy="185" r="6" fill="#000"/>
+<circle cx="166" cy="181" r="4" fill="white"/>
+<ellipse cx="238" cy="185" rx="18" ry="20" fill="white"/>
+<circle cx="238" cy="185" r="12" fill="#3D2314"/>
+<circle cx="238" cy="185" r="6" fill="#000"/>
+<circle cx="242" cy="181" r="4" fill="white"/>
 <g>
             <ellipse cx="200" cy="230" rx="25" ry="18" fill="#8B4513"/>
             <ellipse cx="200" cy="230" rx="22" ry="15" fill="#A0522D"/>
