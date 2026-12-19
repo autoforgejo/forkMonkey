@@ -52,24 +52,24 @@
 <rect width="400" height="400" fill="#1A4D1A"/>
 <polygon points="40,380 20,380 40,330" fill="#0D3D0D" opacity="0.5"/>
 <polygon points="40,380 60,380 40,330" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="120,380 100,380 120,301" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="120,380 140,380 120,301" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="200,380 180,380 200,302" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="200,380 220,380 200,302" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="280,380 260,380 280,303" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="280,380 300,380 280,303" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="360,380 340,380 360,304" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="360,380 380,380 360,304" fill="#1A5C1A" opacity="0.5"/>
+<polygon points="120,380 100,380 120,315" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="120,380 140,380 120,315" fill="#1A5C1A" opacity="0.5"/>
+<polygon points="200,380 180,380 200,330" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="200,380 220,380 200,330" fill="#1A5C1A" opacity="0.5"/>
+<polygon points="280,380 260,380 280,315" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="280,380 300,380 280,315" fill="#1A5C1A" opacity="0.5"/>
+<polygon points="360,380 340,380 360,330" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="360,380 380,380 360,330" fill="#1A5C1A" opacity="0.5"/>
 <circle cx="200" cy="200" r="160" fill="none" stroke="#9400D3" stroke-width="4" opacity="0.3"/><circle cx="200" cy="200" r="175" fill="none" stroke="#4B0082" stroke-width="2" opacity="0.2"/>
-<ellipse cx="115" cy="140" rx="45" ry="50" fill="#9370DB" filter="url(#shadow)"/>
+<ellipse cx="115" cy="140" rx="45" ry="50" fill="#FF69B4" filter="url(#shadow)"/>
 <ellipse cx="115" cy="140" rx="30" ry="35" fill="#FFB6C1"/>
 <ellipse cx="115" cy="145" rx="18" ry="22" fill="#FF9999"/>
-<ellipse cx="285" cy="140" rx="45" ry="50" fill="#9370DB" filter="url(#shadow)"/>
+<ellipse cx="285" cy="140" rx="45" ry="50" fill="#FF69B4" filter="url(#shadow)"/>
 <ellipse cx="285" cy="140" rx="30" ry="35" fill="#FFB6C1"/>
 <ellipse cx="285" cy="145" rx="18" ry="22" fill="#FF9999"/>
-<ellipse cx="200" cy="200" rx="110" ry="115" fill="#9370DB" filter="url(#shadow)"/>
-<ellipse cx="180" cy="140" rx="50" ry="30" fill="#B19CD9" opacity="0.3"/>
-<g clip-path="url(#head-clip)"><text x="120" y="120" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="137" y="253" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="154" y="226" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="171" y="199" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="188" y="172" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="205" y="145" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="222" y="278" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="239" y="251" font-size="18" fill="#FFD700" opacity="0.5">★</text></g>
+<ellipse cx="200" cy="200" rx="110" ry="115" fill="#FF69B4" filter="url(#shadow)"/>
+<ellipse cx="180" cy="140" rx="50" ry="30" fill="#FFB6C1" opacity="0.3"/>
+<g clip-path="url(#head-clip)"><text x="120" y="120" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="265" y="125" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="250" y="130" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="235" y="135" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="220" y="140" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="205" y="145" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="190" y="150" font-size="18" fill="#FFD700" opacity="0.5">★</text><text x="175" y="155" font-size="18" fill="#FFD700" opacity="0.5">★</text></g>
 <ellipse cx="200" cy="235" rx="70" ry="60" fill="#FFDAB9"/>
 <ellipse cx="200" cy="250" rx="55" ry="40" fill="#DEB887" opacity="0.3"/>
 <ellipse cx="162" cy="185" rx="22" ry="24" fill="#000" opacity="0.08"/>
