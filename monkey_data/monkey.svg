@@ -52,15 +52,15 @@
 <rect width="400" height="400" fill="#1A4D1A"/>
 <polygon points="40,380 20,380 40,330" fill="#0D3D0D" opacity="0.5"/>
 <polygon points="40,380 60,380 40,330" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="120,380 100,380 120,329" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="120,380 140,380 120,329" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="200,380 180,380 200,328" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="200,380 220,380 200,328" fill="#1A5C1A" opacity="0.5"/>
+<polygon points="120,380 100,380 120,319" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="120,380 140,380 120,319" fill="#1A5C1A" opacity="0.5"/>
+<polygon points="200,380 180,380 200,308" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="200,380 220,380 200,308" fill="#1A5C1A" opacity="0.5"/>
 <polygon points="280,380 260,380 280,327" fill="#0D3D0D" opacity="0.5"/>
 <polygon points="280,380 300,380 280,327" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="360,380 340,380 360,326" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="360,380 380,380 360,326" fill="#1A5C1A" opacity="0.5"/>
-<circle cx="200" cy="200" r="160" fill="none" stroke="#9400D3" stroke-width="4" opacity="0.3"/><circle cx="200" cy="200" r="175" fill="none" stroke="#4B0082" stroke-width="2" opacity="0.2"/>
+<polygon points="360,380 340,380 360,316" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="360,380 380,380 360,316" fill="#1A5C1A" opacity="0.5"/>
+
 <ellipse cx="115" cy="140" rx="45" ry="50" fill="#FF69B4" filter="url(#shadow)"/>
 <ellipse cx="115" cy="140" rx="30" ry="35" fill="#FFB6C1"/>
 <ellipse cx="115" cy="145" rx="18" ry="22" fill="#FF9999"/>
@@ -90,7 +90,7 @@
         </g>
 <line x1="182" y1="260" x2="218" y2="260" stroke="#5D2E0C" stroke-width="2"/>
 <rect x="142" y="175" width="38" height="28" rx="4" fill="#000" opacity="0.85"/><rect x="220" y="175" width="38" height="28" rx="4" fill="#000" opacity="0.85"/><line x1="180" y1="189" x2="220" y2="189" stroke="#000" stroke-width="3"/><line x1="142" y1="189" x2="120" y2="180" stroke="#000" stroke-width="2"/><line x1="258" y1="189" x2="280" y2="180" stroke="#000" stroke-width="2"/>
-
+<circle cx="100" cy="100" r="3" fill="#FFD700" opacity="0.6"/><circle cx="103" cy="227" r="3" fill="#FFD700" opacity="0.6"/><circle cx="106" cy="154" r="3" fill="#FFD700" opacity="0.6"/><circle cx="109" cy="281" r="3" fill="#FFD700" opacity="0.6"/><circle cx="112" cy="208" r="3" fill="#FFD700" opacity="0.6"/><circle cx="115" cy="135" r="3" fill="#FFD700" opacity="0.6"/><circle cx="118" cy="262" r="3" fill="#FFD700" opacity="0.6"/><circle cx="121" cy="189" r="3" fill="#FFD700" opacity="0.6"/><circle cx="124" cy="116" r="3" fill="#FFD700" opacity="0.6"/><circle cx="127" cy="243" r="3" fill="#FFD700" opacity="0.6"/><circle cx="130" cy="170" r="3" fill="#FFD700" opacity="0.6"/><circle cx="133" cy="297" r="3" fill="#FFD700" opacity="0.6"/>
 <g transform="translate(325, 15)">
             <rect width="65" height="22" rx="4" fill="#A0A0A0" opacity="0.9"/>
             <text x="32" y="15" font-size="8" fill="#FFF" text-anchor="middle" font-family="sans-serif" font-weight="bold">COMMON</text>
